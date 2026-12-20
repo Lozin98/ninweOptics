@@ -1,0 +1,142 @@
+[
+  {
+    "id": "aura-one",
+    "name": "Aura One",
+    "category": "Single Vision",
+    "price": 149,
+    "shape": "square",
+    "tag": "Bestseller",
+    "video": true,
+    "description": "A quietly confident silhouette. Precision-cut titanium meets an airy, everyday fit in our signature optical frame."
+  },
+  {
+    "id": "atlas-air",
+    "name": "Atlas Air",
+    "category": "Progressive",
+    "price": 189,
+    "shape": "round",
+    "tag": "Ultralight",
+    "video": true,
+    "description": "Your whole world, in focus. A softly rounded titanium frame with a generous lens profile for seamless progressive vision."
+  },
+  {
+    "id": "nova-screen",
+    "name": "Nova Screen",
+    "category": "Blue-Light",
+    "price": 129,
+    "shape": "square",
+    "tag": "Screen essential",
+    "video": true,
+    "description": "A considered companion for connected days. A modern, sculpted acetate profile with optional blue-light filtering lenses."
+  },
+  {
+    "id": "eclipse-shift",
+    "name": "Eclipse Shift",
+    "category": "Photochromic",
+    "price": 219,
+    "shape": "aviator",
+    "tag": "Adaptive lens",
+    "video": true,
+    "description": "Made for a changing environment. An architectural frame designed for adaptive lenses that respond to sunlight."
+  },
+  {
+    "id": "orbit-sun",
+    "name": "Orbit Sun",
+    "category": "Sunglasses",
+    "price": 169,
+    "shape": "square",
+    "tag": "Weekend edit",
+    "video": false,
+    "description": "A bold outlook for brighter days. Sculpted proportions and a generous sun lens in a lightweight everyday silhouette."
+  },
+  {
+    "id": "halo-mini",
+    "name": "Halo Mini",
+    "category": "Kids",
+    "price": 89,
+    "shape": "round",
+    "tag": "Little explorers",
+    "video": false,
+    "description": "Big possibilities for small faces. Soft rounded edges and playful colors make this a comfortable first frame."
+  },
+  {
+    "id": "vertex",
+    "name": "Vertex",
+    "category": "Single Vision",
+    "price": 159,
+    "shape": "geometric",
+    "tag": "New arrival",
+    "video": false,
+    "description": "Precision in every angle. An understated geometric frame for a distinctive, effortless point of view."
+  },
+  {
+    "id": "continuum",
+    "name": "Continuum",
+    "category": "Progressive",
+    "price": 199,
+    "shape": "square",
+    "tag": "All-day clarity",
+    "video": false,
+    "description": "From the page in your hands to the horizon ahead. A versatile frame with the depth progressive lenses need."
+  },
+  {
+    "id": "pixel-air",
+    "name": "Pixel Air",
+    "category": "Blue-Light",
+    "price": 139,
+    "shape": "round",
+    "tag": "Workday favorite",
+    "video": false,
+    "description": "An easy fit for your daily rhythm. Featherlight rounded frames with an optional screen-friendly lens finish."
+  },
+  {
+    "id": "solstice",
+    "name": "Solstice",
+    "category": "Photochromic",
+    "price": 229,
+    "shape": "geometric",
+    "tag": "Light responsive",
+    "video": false,
+    "description": "From morning light to golden hour. Thoughtful geometric styling with room for prescription adaptive lenses."
+  },
+  {
+    "id": "horizon",
+    "name": "Horizon",
+    "category": "Sunglasses",
+    "price": 179,
+    "shape": "aviator",
+    "tag": "Beyond the city",
+    "video": false,
+    "description": "A fresh take on the aviator. A sculptural double bridge and spacious lenses for days spent outside."
+  },
+  {
+    "id": "sprout",
+    "name": "Sprout",
+    "category": "Kids",
+    "price": 79,
+    "shape": "square",
+    "tag": "Everyday adventure",
+    "video": false,
+    "description": "A little color, a lot of character. A compact, friendly silhouette made for curious little personalities."
+  },
+  {
+    "id": "aura-studio",
+    "name": "Aura Studio",
+    "category": "Single Vision",
+    "price": 179,
+    "shape": "round",
+    "tag": "Studio edition",
+    "video": false,
+    "description": "A refined round profile with subtle vintage character. A beautifully balanced frame for your everyday prescription."
+  },
+  {
+    "id": "nexus",
+    "name": "Nexus",
+    "category": "Progressive",
+    "price": 209,
+    "shape": "geometric",
+    "tag": "Precision series",
+    "video": false,
+    "description": "Clean lines with a wider field of view. An exacting geometric design built around comfortable progressive lens proportions."
+  }
+]
