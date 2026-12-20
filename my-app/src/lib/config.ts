@@ -1,7 +1,7 @@
 export const BRAND = {
-  name: 'OPTIVA',
+  name: 'Ninwe Optics',
   tagline: 'A new perspective.',
-  email: 'hello@optiva.example',
+  email: 'hello@Ninwe Optics.example',
   currency: 'USD',
   locale: 'en-US',
 } as const

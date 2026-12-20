@@ -1,4 +1,4 @@
-# OPTIVA — a new perspective
+# Ninwe Optics — a new perspective
 
 A local, responsive eyewear storefront built with React, Vite, TypeScript, Tailwind CSS, Framer Motion, and Zustand. It includes 14 sample frames in six categories, three finishes per frame, original local SVG illustrations, and local MP4 previews for each finish of four featured products.
 
